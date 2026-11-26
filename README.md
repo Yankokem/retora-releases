@@ -61,3 +61,12 @@ Source code is private; only compiled Windows installers, Android APKs, and upda
 ### Retora MS Server
 
 - **Host Console** — `.rms` company profile launcher & manager, live LAN IP/port status, connected terminal monitor, automated `.rms` backup scheduler, and GitHub-to-LAN update stager (`server.yml`, `latest.yml`, and APK staging)
+
+## Changelog
+
+### v1.0.1
+- **Crash & Error Logging** — Added automatic local error logs plus privacy-safe Supabase error reporting across Server, Desktop, and Mobile (tagged by company name, device name, app, and version).
+- **In-Place Upgrades** — Aligned Server, Desktop, and Mobile builds to `1.0.1` for direct setup upgrades and GitHub auto-updater distribution.
+
+### v1.0.0
+- Initial public release packages for Retora MS Server (Windows), Retora Desktop (Windows), and Retora Mobile (Android).
